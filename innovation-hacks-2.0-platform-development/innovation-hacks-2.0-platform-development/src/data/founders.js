@@ -1,0 +1,38 @@
+export const founders = [
+  {
+    name: 'SARJAN',
+    role: 'Founder & CEO',
+    skills: ['Full Stack Development', 'AI/ML', 'Cloud Architecture', 'System Design'],
+    quote: '"Innovation is not about ideas. It\'s about making ideas happen."',
+    bio: 'Visionary tech leader with a passion for building platforms that empower the next generation of innovators.',
+    social: { github: '#', linkedin: '#', twitter: '#', instagram: '#' },
+    color: 'sky',
+  },
+  {
+    name: 'KARTHICK KUMAR',
+    role: 'Co-Founder & CTO',
+    skills: ['Cyber Security', 'Blockchain', 'DevOps', 'Backend Engineering'],
+    quote: '"The best way to predict the future is to build it."',
+    bio: 'Security-first engineer who architects robust, scalable systems that stand the test of time.',
+    social: { github: '#', linkedin: '#', twitter: '#', instagram: '#' },
+    color: 'purple',
+  },
+  {
+    name: 'LOKESH',
+    role: 'Co-Founder & COO',
+    skills: ['Project Management', 'UI/UX Design', 'Community Building', 'Marketing'],
+    quote: '"Great things are built by teams, not individuals."',
+    bio: 'Operations mastermind who transforms ambitious visions into flawlessly executed events.',
+    social: { github: '#', linkedin: '#', twitter: '#', instagram: '#' },
+    color: 'pink',
+  },
+  {
+    name: 'NISHANTH',
+    role: 'Co-Founder & CDO',
+    skills: ['Creative Design', 'Motion Graphics', 'Brand Strategy', 'Frontend Development'],
+    quote: '"Design is intelligence made visible."',
+    bio: 'Creative visionary who crafts stunning digital experiences that captivate and inspire.',
+    social: { github: '#', linkedin: '#', twitter: '#', instagram: '#' },
+    color: 'blue',
+  },
+];
